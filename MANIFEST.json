@@ -1,0 +1,8 @@
+{
+"name":" Happy Flappy ",
+"short_name":"Flappy",
+"start_url":".",
+"display":"standalone",
+"background_color":"#70c5ce",
+"theme_color":"#70c5ce"
+}
